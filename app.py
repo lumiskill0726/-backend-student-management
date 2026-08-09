@@ -99,5 +99,5 @@ def update_student(id):
         "message": "Student not found"
     }), 404
 
-
-app.run(debug=True)
+if __name__ == "__main__":
+    app.run(debug=True)
